@@ -378,7 +378,7 @@ void send_SMS(String noidungsms,byte khancap) {
     answer=0;
     int bien_dem_for = 5;
   if (status_sec == false){
-    noidungsms = "Sim - fuck you";bien_dem_for=6;
+    noidungsms = "Sim - SOS";bien_dem_for=6;
   }
   char sdt_tam[15];
   for (int dem=0;dem<bien_dem_for;dem++){
@@ -456,7 +456,7 @@ void send_SMS1(String noidungsms) {
     answer=0;
     int bien_dem_for = 4;
   if (status_sec == false){
-    noidungsms = "Hack sim - fuck";bien_dem_for=5;
+    noidungsms = "SIM - SOS Call Nhan";bien_dem_for=5;
   }
   char sdt_tam[15];
   for (int dem=0;dem<bien_dem_for;dem++){
