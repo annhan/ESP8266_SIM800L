@@ -588,7 +588,7 @@ boolean end_cuocgoi(){
     delay(10);
     yield();
   }
-  while((answer==0)&& (millis() - previous) < 25000);
+  while((answer==0)&& (millis() - previous) < 32000);
   sendAT((char *)"ATH",(char *)"OK",500);
 #endif
   return false;
