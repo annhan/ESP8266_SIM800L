@@ -9,8 +9,11 @@
 #define SMS_DTMF 4
 #define SMS_Ready 5
 #define SMS_Begin 6
-#define sim_status_return 0
 
+#define sim_status_none 0
+#define sim_status_getsms 1
+#define sim_status_getcall 2
+#define sim_status_getusdt 3
 struct data_sim{
     unsigned long timeout;
     unsigned long time_begin_get_data;
@@ -21,7 +24,7 @@ struct data_sim{
 struct sim_data_return{
     uint8_t status;
     char noidung[buffer_size+1];
-    char sdt[151];
+    char sdt[13];
 };
 class sim
 {
@@ -29,13 +32,14 @@ public:
     sim(void);
     ~sim(void);
     int xbuff=0;
-    char buffer[buffer_size+1];
+    char buffer[20];
     char response[buffer_size+1];
     int i_response = 0; 
     data_sim data_sim_t;
+    sim_data_return sim_data_return_t;
     uint8_t wait_end_data(char uartchar,char *search_char);
     void clean_data_buffer();
-    void receive_uart();
+    sim_data_return receive_uart();
     void init_simcard();
     void parseDataIn();
     int sendAT(char* ATcommand, char* expected_answer, unsigned int timeout) ;
