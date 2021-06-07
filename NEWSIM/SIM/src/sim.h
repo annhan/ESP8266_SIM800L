@@ -9,6 +9,8 @@
 #define SMS_DTMF 4
 #define SMS_Ready 5
 #define SMS_Begin 6
+#define sim_status_return 0
+
 struct data_sim{
     unsigned long timeout;
     unsigned long time_begin_get_data;
