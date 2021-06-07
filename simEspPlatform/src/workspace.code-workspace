@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "simEspPlatform",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"array": "cpp",
+			"deque": "cpp",
+			"string": "cpp",
+			"unordered_map": "cpp",
+			"unordered_set": "cpp",
+			"vector": "cpp",
+			"initializer_list": "cpp",
+			"random": "cpp",
+			"new": "cpp",
+			"*.tcc": "c"
+		}
+	}
+}
