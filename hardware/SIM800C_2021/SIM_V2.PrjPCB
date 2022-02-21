@@ -157,106 +157,110 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [GeneratedDocument1]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2-RoundHoles.TXT
+DocumentPath=Project Outputs for SIM_V2\Design Rule Check - SIm800C-V2.html
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2-SlotHoles.TXT
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.DRR
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.EXTREP
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBL
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBO
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBP
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBS
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GD1
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GG1
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GD1
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GKO
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GG1
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM1
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GKO
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM2
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM1
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM4
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM2
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM7
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM4
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM13
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM7
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM15
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM13
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GPB
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GM15
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GPT
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GPB
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTL
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GPT
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTO
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTP
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTS
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.LDP
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.GTS
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.REP
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument26]
+DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument27]
 DocumentPath=Project Outputs for SIM_V2\SIm800C-V2.RUL
 DItemRevisionGUID=
 
@@ -273,7 +277,7 @@ ConfigurationType=Source
 [OutputGroup1]
 Name=Netlist Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=CadnetixNetlist
 OutputName1=Cadnetix Netlist
@@ -379,7 +383,7 @@ OutputDefault20=0
 [OutputGroup2]
 Name=Simulator Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 
 [OutputGroup3]
@@ -457,7 +461,7 @@ PageOptions11=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|Print
 [OutputGroup4]
 Name=Assembly Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=Assembly
 OutputName1=Assembly Drawings
@@ -479,7 +483,7 @@ OutputDefault3=0
 [OutputGroup5]
 Name=Fabrication Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=NC Drill
 OutputName1=NC Drill Files
@@ -559,7 +563,7 @@ Configuration12_Item2=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLaye
 [OutputGroup6]
 Name=Report Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=BOM_PartType
 OutputName1=Bill of Materials
@@ -596,7 +600,7 @@ OutputDefault6=0
 [OutputGroup7]
 Name=Other Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=Text Print
 OutputName1=Text Print
@@ -776,7 +780,7 @@ PageOptions29=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|Print
 [OutputGroup8]
 Name=Validation Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=Component states check
 OutputName1=Server's components states check
@@ -820,7 +824,7 @@ OutputDefault7=0
 [OutputGroup9]
 Name=Export Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=AutoCAD dwg/dxf PCB
 OutputName1=AutoCAD dwg/dxf File PCB
@@ -881,7 +885,7 @@ OutputDefault11=0
 [OutputGroup10]
 Name=PostProcess Outputs
 Description=
-TargetPrinter=Foxit Reader PDF Printer
+TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputType1=Copy Files
 OutputName1=Copy Files

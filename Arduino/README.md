@@ -9,4 +9,5 @@ Using with Fibaro HC2
   * SIM_DTMF - Status DTMF
   * SIM_CALL - Phone number calling quitclaim
 - Check balance
--
+- /set_security?button=6
+- Khi call bat may bam phim 1 la ko call nua

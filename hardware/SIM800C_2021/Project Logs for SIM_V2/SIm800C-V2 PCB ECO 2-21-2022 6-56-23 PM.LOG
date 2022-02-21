@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=NetC1_1 Pin=DC2-1
+Removed Pin From Net: NetName=GND Pin=DC2-2
+Removed Pin From Net: NetName=NetC2_1 Pin=DC2-3
+Removed Member From Class: ClassName=Power Member=DC2
