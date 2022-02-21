@@ -1,4 +1,4 @@
-DRC Rules Export File for PCB: F:\Arduino\Github\ESP8266_SIM800L\hardware\SIM800C_2021\SIm800C-V2.PcbDoc
+DRC Rules Export File for PCB: E:\Arduino\Github\ESP8266_SIM800L\hardware\SIM800C_2021\SIm800C-V2.PcbDoc
 RuleKind=Clearance|RuleName=Clearance_5|Scope=Board|Minimum=20.00
 RuleKind=Clearance|RuleName=Clearance_4|Scope=Board|Minimum=10.00
 RuleKind=Clearance|RuleName=Clearance_3|Scope=Board|Minimum=10.00

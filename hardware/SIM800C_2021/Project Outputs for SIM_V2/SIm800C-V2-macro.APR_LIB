@@ -1,5 +1,5 @@
-G04:AMPARAMS|DCode=23|XSize=23.6mil|YSize=70.9mil|CornerRadius=1.2mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD23*
+G04:AMPARAMS|DCode=24|XSize=23.6mil|YSize=70.9mil|CornerRadius=1.2mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD24*
 21,1,0.0236,0.0685,0,0,180.0*
 21,1,0.0213,0.0709,0,0,180.0*
 1,1,0.0024,-0.0106,0.0343*
@@ -7,8 +7,8 @@ G04:AMPARAMS|DCode=23|XSize=23.6mil|YSize=70.9mil|CornerRadius=1.2mil|HoleSize=0
 1,1,0.0024,0.0106,-0.0343*
 1,1,0.0024,-0.0106,-0.0343*
 %
-G04:AMPARAMS|DCode=24|XSize=27.6mil|YSize=70.9mil|CornerRadius=1.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD24*
+G04:AMPARAMS|DCode=25|XSize=27.6mil|YSize=70.9mil|CornerRadius=1.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD25*
 21,1,0.0276,0.0681,0,0,180.0*
 21,1,0.0248,0.0709,0,0,180.0*
 1,1,0.0028,-0.0124,0.0341*
@@ -16,8 +16,8 @@ G04:AMPARAMS|DCode=24|XSize=27.6mil|YSize=70.9mil|CornerRadius=1.4mil|HoleSize=0
 1,1,0.0028,0.0124,-0.0341*
 1,1,0.0028,-0.0124,-0.0341*
 %
-G04:AMPARAMS|DCode=25|XSize=63mil|YSize=59.1mil|CornerRadius=3mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD25*
+G04:AMPARAMS|DCode=26|XSize=63mil|YSize=59.1mil|CornerRadius=3mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD26*
 21,1,0.0630,0.0531,0,0,180.0*
 21,1,0.0571,0.0591,0,0,180.0*
 1,1,0.0059,-0.0285,0.0266*
@@ -25,8 +25,8 @@ G04:AMPARAMS|DCode=25|XSize=63mil|YSize=59.1mil|CornerRadius=3mil|HoleSize=0mil|
 1,1,0.0059,0.0285,-0.0266*
 1,1,0.0059,-0.0285,-0.0266*
 %
-G04:AMPARAMS|DCode=26|XSize=47.2mil|YSize=86.6mil|CornerRadius=2.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD26*
+G04:AMPARAMS|DCode=27|XSize=47.2mil|YSize=86.6mil|CornerRadius=2.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD27*
 21,1,0.0472,0.0819,0,0,180.0*
 21,1,0.0425,0.0866,0,0,180.0*
 1,1,0.0047,-0.0213,0.0409*
@@ -34,8 +34,8 @@ G04:AMPARAMS|DCode=26|XSize=47.2mil|YSize=86.6mil|CornerRadius=2.4mil|HoleSize=0
 1,1,0.0047,0.0213,-0.0409*
 1,1,0.0047,-0.0213,-0.0409*
 %
-G04:AMPARAMS|DCode=27|XSize=59.1mil|YSize=55.1mil|CornerRadius=2.8mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD27*
+G04:AMPARAMS|DCode=28|XSize=59.1mil|YSize=55.1mil|CornerRadius=2.8mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD28*
 21,1,0.0591,0.0496,0,0,180.0*
 21,1,0.0535,0.0551,0,0,180.0*
 1,1,0.0055,-0.0268,0.0248*
@@ -43,8 +43,8 @@ G04:AMPARAMS|DCode=27|XSize=59.1mil|YSize=55.1mil|CornerRadius=2.8mil|HoleSize=0
 1,1,0.0055,0.0268,-0.0248*
 1,1,0.0055,-0.0268,-0.0248*
 %
-G04:AMPARAMS|DCode=29|XSize=393.7mil|YSize=315mil|CornerRadius=78.7mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=90.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD29*
+G04:AMPARAMS|DCode=30|XSize=393.7mil|YSize=315mil|CornerRadius=78.7mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=90.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD30*
 21,1,0.3937,0.1575,0,0,90.0*
 21,1,0.2362,0.3150,0,0,90.0*
 1,1,0.1575,0.0787,0.1181*
@@ -52,8 +52,8 @@ G04:AMPARAMS|DCode=29|XSize=393.7mil|YSize=315mil|CornerRadius=78.7mil|HoleSize=
 1,1,0.1575,-0.0787,-0.1181*
 1,1,0.1575,-0.0787,0.1181*
 %
-G04:AMPARAMS|DCode=30|XSize=39.4mil|YSize=133.9mil|CornerRadius=9.8mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=90.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD30*
+G04:AMPARAMS|DCode=31|XSize=39.4mil|YSize=133.9mil|CornerRadius=9.8mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=90.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD31*
 21,1,0.0394,0.1142,0,0,90.0*
 21,1,0.0197,0.1339,0,0,90.0*
 1,1,0.0197,0.0571,0.0098*

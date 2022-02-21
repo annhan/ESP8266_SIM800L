@@ -1,5 +1,5 @@
 ----------------------------------------------------------------------------------------------------------------------------------
-NCDrill File Report For: SIm800C-V2.PcbDoc   1/15/2021  4:08:27 PM
+NCDrill File Report For: SIm800C-V2.PcbDoc   2/21/2022  7:48:43 PM
 ----------------------------------------------------------------------------------------------------------------------------------
 
 Layer Pair : Top Layer to Bottom Layer
@@ -17,11 +17,11 @@ T6      40mil (1.016mm)                                           Round         
 T7      40mil (1.021mm)                                           Round             4         PTH        0.00inch (0.00mm)
 T8      43mil (1.1mm)                                             Round             4         PTH        0.00inch (0.00mm)
 T9      45mil (1.143mm)                                           Round             5         PTH        0.00inch (0.00mm)
-T10     47mil (1.199mm)                                           Round             6         PTH        0.00inch (0.00mm)
+T10     47mil (1.199mm)                                           Round             3         PTH        0.00inch (0.00mm)
 T11     50mil (1.27mm)                                            Slot              3         PTH        0.00inch (0.00mm)
-T12     51mil (1.3mm)                                             Round             2         PTH        0.00inch (0.00mm)
+T12     51mil (1.3mm)                                             Round             1         PTH        0.00inch (0.00mm)
 T13     60mil (1.524mm)                                           Round             4         PTH        0.00inch (0.00mm)
 ----------------------------------------------------------------------------------------------------------------------------------
-Totals                                                                              234
+Totals                                                                              230
 
 Total Processing Time (hh:mm:ss) : 00:00:00

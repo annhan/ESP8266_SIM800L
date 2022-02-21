@@ -6,15 +6,15 @@ G04 Layer_Color=128*
 %MOIN*%
 G70*
 G04*
-G04 #@! TF.SameCoordinates,89921D2C-3172-4036-8A71-56443DCFD009*
+G04 #@! TF.SameCoordinates,C6B0D88C-6E69-4BAD-BF38-D2E7A3155905*
 G04*
 G04*
 G04 #@! TF.FilePolarity,Positive*
 G04*
 G01*
 G75*
-G04:AMPARAMS|DCode=24|XSize=27.6mil|YSize=70.9mil|CornerRadius=1.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
-%AMROUNDEDRECTD24*
+G04:AMPARAMS|DCode=25|XSize=27.6mil|YSize=70.9mil|CornerRadius=1.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=180.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD25*
 21,1,0.0276,0.0681,0,0,180.0*
 21,1,0.0248,0.0709,0,0,180.0*
 1,1,0.0028,-0.0124,0.0341*
@@ -22,7 +22,7 @@ G04:AMPARAMS|DCode=24|XSize=27.6mil|YSize=70.9mil|CornerRadius=1.4mil|HoleSize=0
 1,1,0.0028,0.0124,-0.0341*
 1,1,0.0028,-0.0124,-0.0341*
 %
-%ADD24ROUNDEDRECTD24*%
+%ADD25ROUNDEDRECTD25*%
 G04:AMPARAMS|DCode=130|XSize=55.1mil|YSize=70.9mil|CornerRadius=2.8mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=0.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
 %AMROUNDEDRECTD130*
 21,1,0.0551,0.0654,0,0,0.0*
@@ -53,7 +53,7 @@ G04:AMPARAMS|DCode=132|XSize=70.9mil|YSize=98.4mil|CornerRadius=3.5mil|HoleSize=
 1,1,0.0071,0.0319,0.0457*
 %
 %ADD132ROUNDEDRECTD132*%
-D24*
+D25*
 X016094Y040313D02*
 D03*
 X017094Y040313D02*
