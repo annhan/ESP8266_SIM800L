@@ -1,7 +1,0 @@
-Removed Pin From Net: NetName=SIMVCC Pin=Soc2-1
-Removed Pin From Net: NetName=Net1_2 Pin=Soc2-2
-Removed Pin From Net: NetName=Net2_2 Pin=Soc2-3
-Removed Pin From Net: NetName=SGND Pin=Soc2-5
-Removed Pin From Net: NetName=Net3_2 Pin=Soc2-7
-Removed Pin From Net: NetName=CD Pin=Soc2-CD
-Removed Member From Class: ClassName=SIM Member=Soc2

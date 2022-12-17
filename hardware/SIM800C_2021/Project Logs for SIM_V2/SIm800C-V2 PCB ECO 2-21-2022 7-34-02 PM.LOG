@@ -1,9 +1,0 @@
-Removed Pin From Net: NetName=NetC8_2 Pin=ESP1-15
-Removed Pin From Net: NetName=NetC8_1 Pin=ESP1-16
-Change Component Designator: OldDesignator=? NewDesignator=4
-Change Component Designator: OldDesignator=Soc? NewDesignator=Soc2
-Change Net Name : Old Net Name=Net?_2 New Net Name=Net4_2
-Added Pin To Net: NetName=NetESP1_15 Pin=ESP1-15
-Added Net: Name=NetESP1_15
-Added Pin To Net: NetName=NetESP1_16 Pin=ESP1-16
-Added Net: Name=NetESP1_16
