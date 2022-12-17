@@ -2,8 +2,8 @@
 FileName = SIm800C-V2.GBR
 AutoAperture = True
 *************************************************************
-Generating : Top Pad Master
-      File : SIm800C-V2.GPT
+Generating : Top Layer
+      File : SIm800C-V2.GTL
 
     Adding Layer      : Top Layer
 
@@ -11,7 +11,7 @@ Generating : Top Pad Master
 
 
 Used DCodes :
-    D22
+    D16
     D23
     D24
     D25
@@ -37,6 +37,72 @@ Used DCodes :
     D45
     D46
     D76
+    D97
+    D98
+    D99
+    D100
+    D101
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+    D117
+    D118
+    D119
+    D120
+    D121
+    D122
+    D123
+    D124
+    D125
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 7
+      File : SIm800C-V2.GM7
+
+    Adding Layer      : Mechanical 7
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 13
+      File : SIm800C-V2.GM13
+
+    Adding Layer      : Mechanical 13
+
+
+Used DCodes :
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : SIm800C-V2.GBL
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D76
+    D97
+    D102
+    D103
     D104
     D105
     D106
@@ -63,31 +129,81 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Drill Drawing
-      File : SIm800C-V2.GD1
+Generating : Mechanical 4
+      File : SIm800C-V2.GM4
 
-    Adding Drill Pair : Top Layer-Bottom Layer
-
-    Adding Layer      : Drill Drawing
+    Adding Layer      : Mechanical 4
 
 
 Used DCodes :
-    D137
-    D138
-    D139
 *************************************************************
 
 *************************************************************
-Generating : Drill Guide
-      File : SIm800C-V2.GG1
+Generating : Mechanical 2
+      File : SIm800C-V2.GM2
 
-    Adding Drill Pair : Top Layer-Bottom Layer
-
-    Adding Layer      : Drill Guide
+    Adding Layer      : Mechanical 2
 
 
 Used DCodes :
-    D137
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : SIm800C-V2.GM15
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D16
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 1
+      File : SIm800C-V2.GM1
+
+    Adding Layer      : Mechanical 1
+
+
+Used DCodes :
+    D11
+    D127
+*************************************************************
+
+*************************************************************
+Generating : Keep-Out Layer
+      File : SIm800C-V2.GKO
+
+    Adding Layer      : Keep-Out Layer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : SIm800C-V2.GBO
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : SIm800C-V2.GBP
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
 *************************************************************
 
 *************************************************************
@@ -103,7 +219,7 @@ Generating : Bottom Solder
 
 Used DCodes :
     D47
-    D51
+    D72
     D73
     D74
     D75
@@ -128,11 +244,6 @@ Used DCodes :
     D94
     D95
     D96
-    D97
-    D98
-    D133
-    D134
-    D135
 *************************************************************
 
 *************************************************************
@@ -147,7 +258,7 @@ Generating : Top Solder
 
 
 Used DCodes :
-    D31
+    D33
     D47
     D48
     D49
@@ -198,32 +309,6 @@ Used DCodes :
     D94
     D95
     D96
-    D97
-    D98
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 15
-      File : SIm800C-V2.GM15
-
-    Adding Layer      : Mechanical 15
-
-
-Used DCodes :
-    D16
-    D17
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 1
-      File : SIm800C-V2.GM1
-
-    Adding Layer      : Mechanical 1
-
-
-Used DCodes :
-    D11
-    D136
 *************************************************************
 
 *************************************************************
@@ -238,7 +323,6 @@ Generating : Top Paste
 
 
 Used DCodes :
-    D22
     D23
     D24
     D25
@@ -263,162 +347,6 @@ Used DCodes :
     D44
     D45
     D46
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 4
-      File : SIm800C-V2.GM4
-
-    Adding Layer      : Mechanical 4
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 7
-      File : SIm800C-V2.GM7
-
-    Adding Layer      : Mechanical 7
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Layer
-      File : SIm800C-V2.GTL
-
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D16
-    D22
-    D23
-    D24
-    D25
-    D26
-    D27
-    D28
-    D29
-    D30
-    D31
-    D32
-    D33
-    D34
-    D35
-    D36
-    D37
-    D38
-    D39
-    D40
-    D41
-    D42
-    D43
-    D44
-    D45
-    D46
-    D76
-    D99
-    D100
-    D101
-    D102
-    D103
-    D104
-    D105
-    D106
-    D107
-    D108
-    D109
-    D110
-    D111
-    D112
-    D113
-    D114
-    D115
-    D116
-    D117
-    D118
-    D119
-    D120
-    D121
-    D122
-    D123
-    D124
-    D125
-    D126
-    D127
-    D128
-*************************************************************
-
-*************************************************************
-Generating : Bottom Overlay
-      File : SIm800C-V2.GBO
-
-    Adding Layer      : Bottom Overlay
-
-
-Used DCodes :
-    D16
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 13
-      File : SIm800C-V2.GM13
-
-    Adding Layer      : Mechanical 13
-
-
-Used DCodes :
-    D17
-*************************************************************
-
-*************************************************************
-Generating : Bottom Layer
-      File : SIm800C-V2.GBL
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D16
-    D25
-    D76
-    D99
-    D104
-    D105
-    D106
-    D107
-    D108
-    D109
-    D110
-    D111
-    D112
-    D113
-    D114
-    D115
-    D116
-    D117
-    D118
-    D119
-    D120
-    D121
-    D122
-    D123
-    D124
-    D125
-    D126
-    D127
-    D128
-    D129
-    D130
-    D131
-    D132
 *************************************************************
 
 *************************************************************
@@ -441,48 +369,46 @@ Used DCodes :
     D19
     D20
     D21
+    D22
 *************************************************************
 
 *************************************************************
-Generating : Bottom Paste
-      File : SIm800C-V2.GBP
+Generating : Top Pad Master
+      File : SIm800C-V2.GPT
 
-    Adding Layer      : Bottom Paste
-
-    Adding Layer      : Bottom Layer
+    Adding Layer      : Top Layer
 
     Adding Layer      : Multi-Layer
 
 
 Used DCodes :
+    D23
+    D24
     D25
-    D130
-    D131
-    D132
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 2
-      File : SIm800C-V2.GM2
-
-    Adding Layer      : Mechanical 2
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Bottom Pad Master
-      File : SIm800C-V2.GPB
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
     D76
+    D102
+    D103
     D104
     D105
     D106
@@ -503,21 +429,68 @@ Used DCodes :
     D121
     D122
     D123
-    D124
-    D125
-    D126
-    D130
-    D131
-    D132
 *************************************************************
 
 *************************************************************
-Generating : Keep-Out Layer
-      File : SIm800C-V2.GKO
+Generating : Bottom Pad Master
+      File : SIm800C-V2.GPB
 
-    Adding Layer      : Keep-Out Layer
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
 
 
 Used DCodes :
+    D76
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+    D117
+    D118
+    D119
+    D120
+    D121
+    D122
+    D123
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : SIm800C-V2.GD1
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D128
+    D129
+    D130
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : SIm800C-V2.GG1
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D128
 *************************************************************
 
