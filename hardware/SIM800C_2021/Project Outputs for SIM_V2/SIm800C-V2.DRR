@@ -1,5 +1,5 @@
 ----------------------------------------------------------------------------------------------------------------------------------
-NCDrill File Report For: SIm800C-V2.PcbDoc   12/17/2022  11:27:20 AM
+NCDrill File Report For: SIm800C-V2.PcbDoc   12/19/2022  6:51:27 PM
 ----------------------------------------------------------------------------------------------------------------------------------
 
 Layer Pair : Top Layer to Bottom Layer
@@ -9,7 +9,7 @@ ASCII SlotHoles File : SIm800C-V2-SlotHoles.TXT
 Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
 ----------------------------------------------------------------------------------------------------------------------------------
 T1      15mil (0.381mm)                                           Round             46        PTH        0.00inch (0.00mm)
-T2      28mil (0.711mm)                                           Round             94        PTH        0.00inch (0.00mm)
+T2      28mil (0.711mm)                                           Round             93        PTH        0.00inch (0.00mm)
 T3      32mil (0.8mm)                                             Round             8         PTH        0.00inch (0.00mm)
 T4      35mil (0.899mm)                                           Round             4         PTH        0.00inch (0.00mm)
 T5      36mil (0.914mm)                                           Round             7         PTH        0.00inch (0.00mm)
@@ -21,6 +21,6 @@ T10     50mil (1.27mm)                                            Slot          
 T11     51mil (1.3mm)                                             Round             1         PTH        0.00inch (0.00mm)
 T12     60mil (1.524mm)                                           Round             4         PTH        0.00inch (0.00mm)
 ----------------------------------------------------------------------------------------------------------------------------------
-Totals                                                                              193
+Totals                                                                              192
 
 Total Processing Time (hh:mm:ss) : 00:00:00

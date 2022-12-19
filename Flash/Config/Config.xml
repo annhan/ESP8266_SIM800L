@@ -2,7 +2,7 @@
 <DataChest>
   <Data name="ComboBoxFlashBaudrate.Text">
     <Type>String</Type>
-    <Value>230400</Value>
+    <Value>115200</Value>
   </Data>
   <Data name="ComboBoxFlashSize.ItemIndex">
     <Type>Integer</Type>
@@ -22,7 +22,7 @@
   </Data>
   <Data name="FrameConfigLine1.FilePath">
     <Type>String</Type>
-    <Value>E:\Arduino\Github\ESP8266_SIM800L\Hexfile\28-11-2021 V2\ESP8266_SIM800L.ino.bin</Value>
+    <Value>INTERNAL://NODEMCU</Value>
   </Data>
   <Data name="FrameConfigLine1.Offset">
     <Type>String</Type>

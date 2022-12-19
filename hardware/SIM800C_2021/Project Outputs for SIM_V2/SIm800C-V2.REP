@@ -2,6 +2,17 @@
 FileName = SIm800C-V2.GBR
 AutoAperture = True
 *************************************************************
+Generating : Mechanical 13
+      File : SIm800C-V2.GM13
+
+    Adding Layer      : Mechanical 13
+
+
+Used DCodes :
+    D18
+*************************************************************
+
+*************************************************************
 Generating : Top Layer
       File : SIm800C-V2.GTL
 
@@ -69,6 +80,46 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
+Generating : Drill Drawing
+      File : SIm800C-V2.GD1
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D128
+    D129
+    D130
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : SIm800C-V2.GG1
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D128
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : SIm800C-V2.GM15
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D16
+    D18
+*************************************************************
+
+*************************************************************
 Generating : Mechanical 7
       File : SIm800C-V2.GM7
 
@@ -79,14 +130,120 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Mechanical 13
-      File : SIm800C-V2.GM13
+Generating : Top Overlay
+      File : SIm800C-V2.GTO
 
-    Adding Layer      : Mechanical 13
+    Adding Layer      : Top Overlay
 
 
 Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
     D18
+    D19
+    D20
+    D21
+    D22
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : SIm800C-V2.GPT
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D76
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+    D117
+    D118
+    D119
+    D120
+    D121
+    D122
+    D123
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : SIm800C-V2.GPB
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D76
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+    D117
+    D118
+    D119
+    D120
+    D121
+    D122
+    D123
 *************************************************************
 
 *************************************************************
@@ -146,18 +303,6 @@ Generating : Mechanical 2
 
 
 Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 15
-      File : SIm800C-V2.GM15
-
-    Adding Layer      : Mechanical 15
-
-
-Used DCodes :
-    D16
-    D18
 *************************************************************
 
 *************************************************************
@@ -347,150 +492,5 @@ Used DCodes :
     D44
     D45
     D46
-*************************************************************
-
-*************************************************************
-Generating : Top Overlay
-      File : SIm800C-V2.GTO
-
-    Adding Layer      : Top Overlay
-
-
-Used DCodes :
-    D10
-    D11
-    D12
-    D13
-    D14
-    D15
-    D16
-    D17
-    D18
-    D19
-    D20
-    D21
-    D22
-*************************************************************
-
-*************************************************************
-Generating : Top Pad Master
-      File : SIm800C-V2.GPT
-
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D23
-    D24
-    D25
-    D26
-    D27
-    D28
-    D29
-    D30
-    D31
-    D32
-    D33
-    D34
-    D35
-    D36
-    D37
-    D38
-    D39
-    D40
-    D41
-    D42
-    D43
-    D44
-    D45
-    D46
-    D76
-    D102
-    D103
-    D104
-    D105
-    D106
-    D107
-    D108
-    D109
-    D110
-    D111
-    D112
-    D113
-    D114
-    D115
-    D116
-    D117
-    D118
-    D119
-    D120
-    D121
-    D122
-    D123
-*************************************************************
-
-*************************************************************
-Generating : Bottom Pad Master
-      File : SIm800C-V2.GPB
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D76
-    D102
-    D103
-    D104
-    D105
-    D106
-    D107
-    D108
-    D109
-    D110
-    D111
-    D112
-    D113
-    D114
-    D115
-    D116
-    D117
-    D118
-    D119
-    D120
-    D121
-    D122
-    D123
-*************************************************************
-
-*************************************************************
-Generating : Drill Drawing
-      File : SIm800C-V2.GD1
-
-    Adding Drill Pair : Top Layer-Bottom Layer
-
-    Adding Layer      : Drill Drawing
-
-
-Used DCodes :
-    D128
-    D129
-    D130
-*************************************************************
-
-*************************************************************
-Generating : Drill Guide
-      File : SIm800C-V2.GG1
-
-    Adding Drill Pair : Top Layer-Bottom Layer
-
-    Adding Layer      : Drill Guide
-
-
-Used DCodes :
-    D128
 *************************************************************
 

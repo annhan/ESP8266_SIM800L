@@ -11,7 +11,7 @@ D19   ROUNDED             7.874       7.874       0.000  LINE       0.000
 D20   ROUNDED             6.000       6.000       0.000  LINE       0.000
 D21   RECTANGULAR        74.000      29.859       0.000 FLASH       0.000
 D22   RECTANGULAR        50.000     100.000       0.000 FLASH       0.000
-D23   RECTANGULAR        39.370      55.000       0.000 FLASH      90.000
+D23   RECTANGULAR        39.370      55.000       0.000 FLASH     270.000
 D24   RECTANGULAR        39.370      55.000       0.000 FLASH     180.000
 D25   RECTANGULAR        43.307      55.000       0.000 FLASH     270.000
 D30   RECTANGULAR        23.622      35.433       0.000 FLASH     180.000
@@ -30,7 +30,7 @@ D44   RECTANGULAR        47.244      31.496       0.000 FLASH      90.000
 D45   ROUNDED            86.614      23.622       0.000 FLASH     270.000
 D46   RECTANGULAR       212.598     118.110       0.000 FLASH       0.000
 D47   ROUNDED            50.000      50.000       0.000  LINE       0.000
-D48   RECTANGULAR        47.370      63.000       0.000 FLASH      90.000
+D48   RECTANGULAR        47.370      63.000       0.000 FLASH     270.000
 D49   RECTANGULAR        47.370      63.000       0.000 FLASH     180.000
 D50   RECTANGULAR        51.307      63.000       0.000 FLASH     270.000
 D55   RECTANGULAR        31.622      43.433       0.000 FLASH     180.000
