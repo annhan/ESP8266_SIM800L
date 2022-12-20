@@ -1,0 +1,7 @@
+Change Component Comment : Designator=Cx4 Old Comment=10uF New Comment=103
+Change Component Comment : Designator=Cx3 Old Comment=100nF New Comment=103
+Change Component Comment : Designator=F2 Old Comment=FB1 New Comment=600R@100Mhz
+Change Component Designator: OldDesignator=0R NewDesignator=5
+Change Component Designator: OldDesignator=100nF NewDesignator=C7
+Change Component Designator: OldDesignator=100nF NewDesignator=C10
+Added Member To Class: ClassName=SIM Member=Component C10 CN

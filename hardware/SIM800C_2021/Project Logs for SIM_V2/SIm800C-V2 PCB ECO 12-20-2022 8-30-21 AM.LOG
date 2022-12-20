@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=NetCx6_2 Pin=R10-1
+Added Pin To Net: NetName=NetCx6_2 Pin=R10-2
+Change Net Name : Old Net Name=NetC1_1 New Net Name=+12
+Change Net Name : Old Net Name=NetC7_2 New Net Name=4V
+Change Net Name : Old Net Name=NetCx6_2 New Net Name=VCC_LESP
+Change Net Name : Old Net Name=NetESP1_3 New Net Name=ENB
+Change Net Name : Old Net Name=NetESP1_4 New Net Name=GPIO16
+Change Net Name : Old Net Name=NetESP1_5 New Net Name=GPIO14
+Change Net Name : Old Net Name=NetESP1_6 New Net Name=GPIO12
+Change Net Name : Old Net Name=NetESP1_7 New Net Name=GPIO13
+Change Net Name : Old Net Name=NetESP1_10 New Net Name=GPIO15
+Change Net Name : Old Net Name=NetESP1_12 New Net Name=GPIO0
+Change Net Name : Old Net Name=NetESP1_13 New Net Name=GPIO4
+Change Net Name : Old Net Name=NetR3_2 New Net Name=LED_SIM
+Change Net Name : Old Net Name=SGND New Net Name=GND_L_SIM
+Added Pin To Net: NetName=GPIO2 Pin=ESP1-11
+Added Pin To Net: NetName=GPIO2 Pin=HD1-4
+Added Pin To Net: NetName=GPIO2 Pin=R10-1
+Added Net: Name=GPIO2
+Added Member To Class: ClassName=Sheet1 Member=Component R? Res

@@ -11,3 +11,14 @@ Using with Fibaro HC2
 - Check balance
 - /set_security?button=6
 - Khi call bat may bam phim 1 la ko call nua
+
+- Set baudrate
+AT+IPR=115200
+
+- Set disblae 
+
+AT+IFC=0,0
+
+- Save
+
+AT&W

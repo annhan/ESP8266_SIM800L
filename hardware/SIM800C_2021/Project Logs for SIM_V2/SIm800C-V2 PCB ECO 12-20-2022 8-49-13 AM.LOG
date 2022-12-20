@@ -1,0 +1,3 @@
+Change Component Footprint: Designator=SW2 Old Footprint=SW1-SMD New Footprint=SW2
+Added Member To Class: ClassName=Sheet1 Member=Component R5 Res
+Added Member To Class: ClassName=Sheet1 Member=Component R7 Res

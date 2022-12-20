@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=V_ESP Pin=R5-1
+Added Pin To Net: NetName=VCC_LESP Pin=R5-1
+Added Member To Class: ClassName=Sheet1 Member=Component R5 Res
+Added Member To Class: ClassName=Sheet1 Member=Component R7 Res

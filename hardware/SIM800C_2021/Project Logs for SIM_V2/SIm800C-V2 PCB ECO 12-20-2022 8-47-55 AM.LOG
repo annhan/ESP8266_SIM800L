@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=TX_ESP Pin=R5-1
+Removed Pin From Net: NetName=RX_ESP Pin=R7-1
+Removed Member From Class: ClassName=MCU Member=R5
+Removed Member From Class: ClassName=MCU Member=R7
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=R? NewDesignator=R7
+Added Pin To Net: NetName=RX_ESP Pin=ESP1-15
+Added Pin To Net: NetName=TX_ESP Pin=ESP1-16
+Change Net Name : Old Net Name=NET New Net Name=GSM_ANTEN
+Added Member To Class: ClassName=Sheet1 Member=Component R5 Res

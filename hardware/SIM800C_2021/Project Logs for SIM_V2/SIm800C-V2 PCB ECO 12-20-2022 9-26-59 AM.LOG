@@ -1,0 +1,13 @@
+Change Component Footprint: Designator=JP9 Old Footprint=JP5 New Footprint=JP6-D1T
+Change Component Comment : Designator=JP9 Old Comment=JP5 New Comment=JP6
+Change Component Designator: OldDesignator=100nF NewDesignator=Cx11
+Change component parameters: Designator = "JP9" ("JP9"); Footprint = "JP5"; UniqueID = "\VYSBHMGO\YGLNVRPE" ("\VYSBHMGO\YGLNVRPE")
+Change component parameters (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx143121.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NoPins"; Value = "06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "partNo"; Value = "613006143121"; VariantName = "[No Variations]"

@@ -1,0 +1,5 @@
+Change Net Name : Old Net Name=NetC8_1 New Net Name=TX_ESP
+Change Net Name : Old Net Name=NetC8_2 New Net Name=RX_ESP
+Change Net Name : Old Net Name=NetR11_1 New Net Name=TX_SIM
+Change Net Name : Old Net Name=NetR12_1 New Net Name=RX_SIM
+Added Member To Class: ClassName=Sheet1 Member=Component R? Res

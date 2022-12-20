@@ -1,0 +1,12 @@
+Change Component Comment : Designator=Cx5 Old Comment=100nF New Comment=103
+Change Component Comment : Designator=F2 Old Comment=FB1 New Comment=600R@100Mhz
+Change Component Designator: OldDesignator=0R NewDesignator=5
+Change Component Designator: OldDesignator=0R NewDesignator=7
+Change Component Designator: OldDesignator=100nF NewDesignator=Cx12
+Added Component: Designator=DC1(DC_V2)
+Added Pin To Net: NetName=+12 Pin=DC1-1
+Added Pin To Net: NetName=GND Pin=DC1-2
+Added Pin To Net: NetName=V_ESP Pin=DC1-3
+Added Member To Class: ClassName=SIM Member=Component 7 22R
+Added Member To Class: ClassName=SIM Member=Component C7 CN
+Added Member To Class: ClassName=Power Member=Component DC1 DC_V2
